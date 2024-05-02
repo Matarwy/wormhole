@@ -34,6 +34,8 @@ from algosdk.v2client import indexer
 
 import pprint
 
+import utils.transport
+import utils.session
 class AlgoTest(PortalCore):
     def __init__(self) -> None:
         super().__init__()
